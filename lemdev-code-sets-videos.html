@@ -1,0 +1,588 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="dark" />
+    <link rel="icon" href="data:," />
+    <title>LemDev — Code Sets &amp; Videos</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
+    <style>
+      :root {
+        --bg: #08080c;
+        --bg-2: #0e0e14;
+        --panel: #12121b;
+        --panel-2: #171724;
+        --line: #262633;
+        --ink: #f4f4f0;
+        --muted: #a7a7b5;
+        --dim: #6d6d7d;
+        --lime: #c6f135;
+        --red: #ff3b30;
+        --cyan: #38e1ff;
+        --amber: #ffb340;
+        --violet: #b18cff;
+        --pink: #ff6ec7;
+        --radius: 14px;
+      }
+      * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: "Barlow", system-ui, sans-serif;
+        font-size: 17px;
+        line-height: 1.45;
+        padding-bottom: max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px));
+        -webkit-font-smoothing: antialiased;
+      }
+      .wrap { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
+
+      /* ---------- HERO ---------- */
+      .hero {
+        padding: 44px 0 8px;
+        position: relative;
+      }
+      .rec-line {
+        display: flex; align-items: center; gap: 10px;
+        font-family: "JetBrains Mono", monospace;
+        font-size: 13px; letter-spacing: .14em; text-transform: uppercase;
+        color: var(--muted);
+      }
+      .rec-dot {
+        width: 11px; height: 11px; border-radius: 50%;
+        background: var(--red);
+        box-shadow: 0 0 12px var(--red);
+        animation: blink 1.6s steps(1) infinite;
+      }
+      @keyframes blink { 0%, 60% { opacity: 1; } 61%, 100% { opacity: .15; } }
+      @media (prefers-reduced-motion: reduce) {
+        .rec-dot { animation: none; }
+        .ticker-track { animation: none !important; }
+        html { scroll-behavior: auto; }
+      }
+      h1 {
+        font-family: "Barlow Condensed", sans-serif;
+        font-weight: 700;
+        font-size: clamp(64px, 15vw, 148px);
+        line-height: .92;
+        letter-spacing: .005em;
+        margin: 14px 0 4px;
+        text-transform: uppercase;
+      }
+      h1 .accent { color: var(--lime); }
+      .tagline {
+        font-family: "Barlow Condensed", sans-serif;
+        font-weight: 600;
+        text-transform: uppercase;
+        letter-spacing: .06em;
+        font-size: clamp(24px, 4.2vw, 36px);
+        line-height: 1.1;
+        color: var(--lime);
+        margin: 10px 0 0;
+      }
+      .hero-sub {
+        font-size: clamp(19px, 3.4vw, 26px);
+        font-weight: 500;
+        color: var(--ink);
+        max-width: 34ch;
+        margin: 10px 0 0;
+      }
+      .hero-sub strong { color: var(--lime); font-weight: 700; }
+      .chips {
+        display: flex; flex-wrap: wrap; gap: 10px;
+        margin: 26px 0 6px; padding: 0; list-style: none;
+      }
+      .chips li {
+        font-family: "JetBrains Mono", monospace;
+        font-size: 14px; font-weight: 700;
+        border: 1px solid var(--line);
+        background: var(--panel);
+        border-radius: 999px;
+        padding: 9px 16px;
+        display: flex; align-items: center; gap: 8px;
+      }
+      .chips li b { color: var(--lime); font-size: 17px; }
+      .chips li .dot-sep { color: var(--dim); }
+
+      /* ---------- TICKER ---------- */
+      .ticker {
+        margin: 34px 0 0;
+        border-top: 1px solid var(--line);
+        border-bottom: 1px solid var(--line);
+        overflow: hidden;
+        background: var(--bg-2);
+      }
+      .ticker-track {
+        display: flex; gap: 0; width: max-content;
+        animation: slide 46s linear infinite;
+        padding: 10px 0;
+      }
+      .ticker-track span {
+        font-family: "JetBrains Mono", monospace;
+        font-size: 14px; font-weight: 700; letter-spacing: .08em;
+        color: var(--muted);
+        padding: 0 18px; white-space: nowrap;
+      }
+      .ticker-track span i { color: var(--lime); font-style: normal; padding-right: 18px; }
+      @keyframes slide { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+
+      /* ---------- SECTIONS ---------- */
+      section { padding: 52px 0 6px; }
+      .sec-head {
+        display: flex; align-items: baseline; gap: 16px; flex-wrap: wrap;
+        margin-bottom: 8px;
+      }
+      h2 {
+        font-family: "Barlow Condensed", sans-serif;
+        font-weight: 700; text-transform: uppercase;
+        font-size: clamp(40px, 8vw, 64px);
+        line-height: 1; margin: 0;
+      }
+      .sec-note { color: var(--muted); font-size: 17px; max-width: 62ch; margin: 6px 0 26px; }
+      .sec-note strong { color: var(--ink); }
+
+      /* ---------- SETS ---------- */
+      .sets {
+        display: grid; gap: 16px;
+        grid-template-columns: 1fr;
+      }
+      @media (min-width: 720px) { .sets { grid-template-columns: 1fr 1fr; } }
+      .set-card {
+        background: var(--panel);
+        border: 1px solid var(--line);
+        border-radius: var(--radius);
+        padding: 24px 22px 20px;
+        display: flex; flex-direction: column; gap: 12px;
+        position: relative;
+        overflow: hidden;
+      }
+      .set-card::before {
+        content: ""; position: absolute; inset: 0 auto 0 0; width: 5px;
+        background: var(--card-accent, var(--lime));
+      }
+      .set-card.featured { background: var(--panel-2); border-color: #3a3a4d; }
+      .set-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; }
+      .set-name {
+        font-family: "Barlow Condensed", sans-serif;
+        font-weight: 700; text-transform: uppercase;
+        font-size: 34px; line-height: 1; margin: 0;
+      }
+      .set-price {
+        font-family: "JetBrains Mono", monospace;
+        font-weight: 700; font-size: 30px; color: var(--card-accent, var(--lime));
+        white-space: nowrap; line-height: 1;
+      }
+      .set-price.proposed { font-size: 15px; color: var(--amber); text-align: right; line-height: 1.3; max-width: 15ch; white-space: normal; }
+      .set-inside { margin: 0; padding: 0; list-style: none; display: grid; gap: 7px; }
+      .set-inside li { color: var(--muted); font-size: 16.5px; padding-left: 20px; position: relative; }
+      .set-inside li::before {
+        content: "▸"; position: absolute; left: 2px;
+        color: var(--card-accent, var(--lime)); font-weight: 700;
+      }
+      .set-inside li strong { color: var(--ink); font-weight: 600; }
+      .set-status {
+        margin-top: auto;
+        border-top: 1px dashed var(--line);
+        padding-top: 12px;
+        font-size: 14.5px; color: var(--dim);
+      }
+      .set-buy {
+        display: block;
+        margin-top: 14px;
+        text-align: center;
+        font-family: "JetBrains Mono", monospace;
+        font-weight: 700; font-size: 16px;
+        letter-spacing: .04em;
+        color: #0a0a05; background: var(--lime);
+        border-radius: 10px;
+        padding: 13px 16px;
+        text-decoration: none;
+      }
+      .set-buy:hover { background: #d4f75c; }
+      .set-buy:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
+
+      /* ---------- DONE-FOR-YOU SERVICE ---------- */
+      .dfy {
+        margin-top: 22px;
+        background: var(--panel);
+        border: 1px solid var(--line);
+        border-radius: var(--radius);
+        padding: 24px 22px 20px;
+      }
+      .dfy-title {
+        font-family: "Barlow Condensed", sans-serif;
+        font-weight: 700; text-transform: uppercase;
+        font-size: 34px; line-height: 1; margin: 0 0 6px;
+      }
+      .dfy-note { margin: 0 0 16px; color: var(--muted); font-size: 16.5px; max-width: 62ch; }
+      .dfy-note strong { color: var(--ink); }
+      .dfy-list { margin: 0; padding: 0; list-style: none; display: grid; gap: 0; }
+      .dfy-list li {
+        display: flex; align-items: baseline; justify-content: space-between; gap: 16px; flex-wrap: wrap;
+        padding: 13px 0;
+        border-top: 1px dashed var(--line);
+      }
+      .dfy-list li:first-child { border-top: none; padding-top: 2px; }
+      .dfy-item { color: var(--ink); font-weight: 600; font-size: 17px; }
+      .dfy-item span { color: var(--muted); font-weight: 400; }
+      .dfy-price {
+        font-family: "JetBrains Mono", monospace;
+        font-weight: 700; font-size: 20px; color: var(--lime);
+        white-space: nowrap; line-height: 1.2; text-align: right;
+      }
+      .dfy-price small {
+        display: block; font-size: 12px; font-weight: 500; color: var(--muted);
+        letter-spacing: .06em; text-transform: uppercase; margin-top: 3px;
+      }
+
+      /* ---------- VIDEO WALL ---------- */
+      .wall {
+        display: grid; gap: 14px;
+        grid-template-columns: 1fr 1fr;
+      }
+      @media (min-width: 860px) { .wall { grid-template-columns: 1fr 1fr 1fr; } }
+      .tile {
+        border-radius: var(--radius);
+        border: 1px solid var(--line);
+        padding: 18px 16px 16px;
+        min-height: 196px;
+        display: flex; flex-direction: column;
+        position: relative; overflow: hidden;
+        background:
+          radial-gradient(120% 90% at 85% -10%, color-mix(in srgb, var(--tile-accent) 34%, transparent), transparent 60%),
+          linear-gradient(160deg, #191926, #0c0c12 70%);
+      }
+      .tile::after {
+        content: ""; position: absolute; inset: 0; pointer-events: none;
+        background: repeating-linear-gradient(0deg, rgba(255,255,255,.028) 0 1px, transparent 1px 4px);
+      }
+      .tile-badges { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: auto; position: relative; z-index: 1; }
+      .badge {
+        font-family: "JetBrains Mono", monospace;
+        font-size: 11.5px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase;
+        border-radius: 999px; padding: 5px 10px;
+        background: rgba(0,0,0,.45); border: 1px solid var(--line); color: var(--ink);
+        display: inline-flex; align-items: center; gap: 6px; min-height: 26px;
+      }
+      .badge.new { background: var(--lime); color: #0a0a05; border-color: var(--lime); }
+      .badge .tri { color: var(--tile-accent); font-size: 10px; }
+      .badge.new .tri { color: #0a0a05; }
+      .tile-code {
+        font-family: "JetBrains Mono", monospace;
+        font-weight: 700;
+        font-size: clamp(26px, 5.4vw, 36px);
+        line-height: 1.05; margin: 22px 0 6px;
+        color: var(--tile-accent);
+        position: relative; z-index: 1;
+        word-break: break-word;
+      }
+      .tile-line { margin: 0; color: var(--ink); font-size: 16px; font-weight: 500; position: relative; z-index: 1; }
+      .tile-meta {
+        margin-top: 12px; position: relative; z-index: 1;
+        font-family: "JetBrains Mono", monospace; font-size: 12px; color: var(--muted);
+        letter-spacing: .06em; text-transform: uppercase;
+      }
+
+      /* ---------- CHANNELS ---------- */
+      .channels { display: grid; gap: 16px; grid-template-columns: 1fr; }
+      @media (min-width: 860px) { .channels { grid-template-columns: 1fr 1fr 1fr; } }
+      .chan {
+        background: var(--panel); border: 1px solid var(--line);
+        border-radius: var(--radius); padding: 24px 22px 20px;
+        display: flex; flex-direction: column; gap: 10px;
+      }
+      .chan-name {
+        font-family: "Barlow Condensed", sans-serif; font-weight: 700; text-transform: uppercase;
+        font-size: 36px; line-height: 1; margin: 0; color: var(--chan-accent);
+      }
+      .chan p { margin: 0; color: var(--muted); font-size: 16.5px; }
+      .chan p strong { color: var(--ink); }
+      .chan-status {
+        margin-top: auto; border-top: 1px dashed var(--line); padding-top: 12px;
+        font-size: 14.5px; color: var(--dim);
+      }
+
+      /* ---------- SCRUB ---------- */
+      .scrub {
+        margin-top: 52px;
+        border: 1px solid #3d4a12;
+        background: linear-gradient(150deg, #141a08, #0c0e06 70%);
+        border-radius: var(--radius);
+        padding: 30px 24px;
+      }
+      .scrub h2 { color: var(--lime); }
+      .scrub p { color: var(--ink); font-size: 18px; max-width: 64ch; margin: 10px 0 0; }
+      .scrub ul {
+        margin: 18px 0 0; padding: 0; list-style: none;
+        display: flex; flex-wrap: wrap; gap: 10px;
+      }
+      .scrub li {
+        font-family: "JetBrains Mono", monospace; font-size: 13.5px; font-weight: 700;
+        border: 1px solid #46531c; border-radius: 999px; padding: 8px 14px;
+        color: var(--lime); background: rgba(0,0,0,.35);
+      }
+      .scrub li s { color: #8a9a55; text-decoration-color: var(--red); text-decoration-thickness: 2px; }
+
+      /* ---------- FOOTER ---------- */
+      footer {
+        margin-top: 60px;
+        border-top: 1px solid var(--line);
+        padding: 28px 0 40px;
+        color: var(--muted);
+      }
+      .soon {
+        display: inline-block;
+        font-family: "JetBrains Mono", monospace; font-weight: 700; font-size: 14px;
+        letter-spacing: .1em; text-transform: uppercase;
+        color: #0a0a05; background: var(--lime);
+        border-radius: 8px; padding: 10px 16px; margin-bottom: 18px;
+      }
+      footer p { margin: 4px 0; font-size: 15.5px; }
+      footer .brand {
+        font-family: "Barlow Condensed", sans-serif; font-weight: 700; text-transform: uppercase;
+        font-size: 26px; color: var(--ink); letter-spacing: .02em;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+
+      <!-- HERO -->
+      <header class="hero">
+        <div class="rec-line"><span class="rec-dot" aria-hidden="true"></span> LemDev.com — on the wall</div>
+        <h1>LemDev<br /><span class="accent">Code Sets</span></h1>
+        <p class="tagline">LemDev — the masters of code.</p>
+        <p class="hero-sub"><strong>63 working prompt codes.</strong> Type the code, the AI does the job — proven on real builds, sold as sets.</p>
+        <ul class="chips">
+          <li><b>63</b> codes</li>
+          <li><b>51</b> with a talker video</li>
+          <li><b>10</b> Editions</li>
+        </ul>
+      </header>
+    </div>
+
+    <!-- TICKER -->
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker-track" id="tickerTrack">
+        <span><i>◆</i>FIRE9z</span><span><i>◆</i>REA9z</span><span><i>◆</i>PROOF9z</span><span><i>◆</i>GOLD9z</span><span><i>◆</i>TUNE9z</span><span><i>◆</i>BENCH9z</span><span><i>◆</i>HOST9z</span><span><i>◆</i>TRAIN9z</span><span><i>◆</i>SERVE9z</span><span><i>◆</i>SHIP9z</span><span><i>◆</i>TEST9z</span><span><i>◆</i>INTAKE9z</span><span><i>◆</i>CLAIM9z</span><span><i>◆</i>DRIVE9z</span><span><i>◆</i>TRAP9z</span><span><i>◆</i>METRIC9z</span><span><i>◆</i>FUNNEL9z</span><span><i>◆</i>DIFF9z</span><span><i>◆</i>4242</span><span><i>◆</i>2424</span><span><i>◆</i>11v2</span>
+      </div>
+    </div>
+
+    <div class="wrap">
+
+      <!-- THE SETS -->
+      <section id="sets">
+        <div class="sec-head"><h2>The Sets</h2></div>
+        <p class="sec-note">The 63 codes are grouped into <strong>10 editions</strong> — themed packs on the Code Picker. Four ways in: buy by the edition, or take a set. Every code is a full working prompt — type the code, the AI runs the job end to end and reports back with proof.</p>
+
+        <div class="sets">
+          <article class="set-card" style="--card-accent: var(--cyan)">
+            <div class="set-top">
+              <h3 class="set-name">Starter Set</h3>
+              <div class="set-price">$29</div>
+            </div>
+            <ul class="set-inside">
+              <li><strong>Editions 1 + 2 — 14 codes</strong></li>
+              <li><strong>Start Right</strong> group — set up a job the right way, first try</li>
+              <li><strong>Demo &amp; Show</strong> group — demos and explainers that prove the work</li>
+              <li>The front door: the codes every build starts with</li>
+            </ul>
+            <p class="set-status">Checkout not built yet — sets are being mastered for sale now. Scrubbed LemDev copies in production.</p>
+          </article>
+
+          <article class="set-card" style="--card-accent: var(--lime)">
+            <div class="set-top">
+              <h3 class="set-name">Builder Set</h3>
+              <div class="set-price">$79</div>
+            </div>
+            <ul class="set-inside">
+              <li><strong>Editions 1–6 — 38 codes</strong></li>
+              <li><strong>Everything in Starter</strong>, plus:</li>
+              <li><strong>Build Better</strong> group — build it, then improve it</li>
+              <li><strong>Ship &amp; Learn</strong> group — ship it and keep what worked</li>
+              <li><strong>Firecrawl</strong> — the local web-data server codes</li>
+              <li><strong>Research &amp; Verify</strong> group — deep research that comes back with sources and proof</li>
+            </ul>
+            <p class="set-status">Checkout not built yet — sets are being mastered for sale now. Scrubbed LemDev copies in production.</p>
+          </article>
+
+          <article class="set-card featured" style="--card-accent: var(--pink)">
+            <div class="set-top">
+              <h3 class="set-name">Full Library</h3>
+              <div class="set-price">$199</div>
+            </div>
+            <ul class="set-inside">
+              <li><strong>All 63 codes</strong> — Editions 1–10, the whole Code Picker, nothing held back</li>
+              <li><strong>Claim Work</strong> + <strong>Models</strong> groups included</li>
+              <li>The number codes: <strong>4242</strong> · <strong>2424</strong> · <strong>2342zt1</strong></li>
+              <li>The <strong>11v2</strong> video standard — build, review, improve, approve</li>
+            </ul>
+            <p class="set-status">Checkout not built yet — sets are being mastered for sale now. Scrubbed LemDev copies in production.</p>
+          </article>
+
+          <article class="set-card" style="--card-accent: var(--amber)">
+            <div class="set-top">
+              <h3 class="set-name">Models Set</h3>
+              <div class="set-price proposed">PROPOSED $249 — not set yet</div>
+            </div>
+            <ul class="set-inside">
+              <li><strong>Edition 10 — the Models edition</strong></li>
+              <li><strong>GOLD9z</strong> — gold training data, code-verified</li>
+              <li><strong>TUNE9z</strong> — fine-tune the model on your own machine</li>
+              <li><strong>BENCH9z</strong> — grade it on a sealed holdout</li>
+              <li><strong>HOST9z</strong> — serve it pinned, no surprise reloads</li>
+              <li>Plus the BENCH / PROOF support codes</li>
+            </ul>
+            <p class="set-status">Checkout not built yet — sets are being mastered for sale now. Scrubbed LemDev copies in production.</p>
+          </article>
+
+          <article class="set-card featured" style="--card-accent: var(--violet)">
+            <div class="set-top">
+              <h3 class="set-name">Edition 12 — Brief Right</h3>
+              <div class="set-price">$20</div>
+            </div>
+            <p class="set-inside" style="color: var(--ink); font-weight: 600;">Brief Right — three codes that teach your AI to take a brief like a pro.</p>
+            <ul class="set-inside">
+              <li><strong>GOAL9z</strong> — the seven-part goal prompt</li>
+              <li><strong>RAMBLE9z</strong> — ramble to goal prompt: talk it out, get a clean brief back</li>
+              <li><strong>SOP9z</strong> — SOP or goal picker: fixed path or open goal, picked right</li>
+            </ul>
+            <p class="set-status">Code Picker Edition 12 — Brief Right · $20 one-time. Delivered same-day by email from desk@lemdev.com — sent by hand, no instant download.</p>
+            <a class="set-buy" href="https://buy.stripe.com/fZu28r3PE1ae3WA3wfb3q0v" target="_blank" rel="noopener">Buy Edition 12 — $20</a>
+          </article>
+        </div>
+        <p class="sec-note" style="margin: 20px 0 0;">Single Editions: $20 each · Updates $2/mo, optional, never required.</p>
+
+        <div class="dfy">
+          <h3 class="dfy-title">Done-For-You Service</h3>
+          <p class="dfy-note">Separate from the sets above. <strong>Don't want to run the codes yourself?</strong> LemDev runs them for you — these are service prices, not set prices.</p>
+          <ul class="dfy-list">
+            <li>
+              <span class="dfy-item">Licence</span>
+              <span class="dfy-price">$149<small>one-time</small></span>
+            </li>
+            <li>
+              <span class="dfy-item">Service <span>— a done-for-you 2424 run</span></span>
+              <span class="dfy-price">$600<small>per run</small></span>
+            </li>
+            <li>
+              <span class="dfy-item">Run + starter library</span>
+              <span class="dfy-price">$1,500</span>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- VIDEO WALL -->
+      <section id="videos">
+        <div class="sec-head"><h2>The Video Wall</h2></div>
+        <p class="sec-note"><strong>51 of the 63 codes already have a talker video</strong> — a host walks the code, shows what it does, shows the proof. This is the launch lineup; the full wall posts with Batch 1.</p>
+
+        <div class="wall">
+          <article class="tile" style="--tile-accent: var(--red)">
+            <div class="tile-badges"><span class="badge"><span class="tri">▶</span> Full video</span></div>
+            <h3 class="tile-code">FIRE9z</h3>
+            <p class="tile-line">Deep research that comes back with sources, not guesses.</p>
+            <div class="tile-meta">Research</div>
+          </article>
+
+          <article class="tile" style="--tile-accent: var(--cyan)">
+            <div class="tile-badges"><span class="badge"><span class="tri">▶</span> Full video</span></div>
+            <h3 class="tile-code">REA9z</h3>
+            <p class="tile-line">Reverse engineer anything — toward profit.</p>
+            <div class="tile-meta">Research</div>
+          </article>
+
+          <article class="tile" style="--tile-accent: var(--lime)">
+            <div class="tile-badges"><span class="badge"><span class="tri">▶</span> Full video</span></div>
+            <h3 class="tile-code">PROOF9z</h3>
+            <p class="tile-line">The proof pass. Show it, or it didn't happen.</p>
+            <div class="tile-meta">Proof</div>
+          </article>
+
+          <article class="tile" style="--tile-accent: var(--amber)">
+            <div class="tile-badges"><span class="badge new">New</span><span class="badge"><span class="tri">▶</span> Full video</span></div>
+            <h3 class="tile-code">MODEL CODES</h3>
+            <p class="tile-line">The explainer: GOLD9z → TUNE9z → BENCH9z → HOST9z, the whole model pipeline.</p>
+            <div class="tile-meta">11v2 · 2:53</div>
+          </article>
+
+          <article class="tile" style="--tile-accent: var(--violet)">
+            <div class="tile-badges"><span class="badge"><span class="tri">▶</span> Short clip</span></div>
+            <h3 class="tile-code">TRAIN9z</h3>
+            <p class="tile-line">Training lessons for people — one skill at a time.</p>
+            <div class="tile-meta">Training</div>
+          </article>
+
+          <article class="tile" style="--tile-accent: var(--pink)">
+            <div class="tile-badges"><span class="badge"><span class="tri">▶</span> Short clip</span></div>
+            <h3 class="tile-code">SERVE9z</h3>
+            <p class="tile-line">Your own local web-data server, up and answering.</p>
+            <div class="tile-meta">Serving</div>
+          </article>
+        </div>
+      </section>
+
+      <!-- CHANNELS -->
+      <section id="channels">
+        <div class="sec-head"><h2>Where the Money Comes From</h2></div>
+        <p class="sec-note">Three doors, one funnel: the videos bring people in, the free demo shows the goods, the sets are what they buy.</p>
+
+        <div class="channels">
+          <article class="chan" style="--chan-accent: var(--red)">
+            <h3 class="chan-name">YouTube</h3>
+            <p><strong>Full talker videos + Shorts.</strong> Every code gets its own video — the host runs the code on screen and shows the result. The current full talkers are internal cuts; they are being remade clean for public posting — no shop talk, no internal names.</p>
+            <p class="chan-status">Public cuts in production.</p>
+          </article>
+
+          <article class="chan" style="--chan-accent: var(--cyan)">
+            <h3 class="chan-name">TikTok</h3>
+            <p><strong>30–60 second clips, one code per clip.</strong> The sharpest moment of each talker, cut tight, with the link back to LemDev.com where the sets live.</p>
+            <p class="chan-status">First teaser posted via the owner's account; LemDev channel comes as the clean cuts land.</p>
+          </article>
+
+          <article class="chan" style="--chan-accent: var(--lime)">
+            <h3 class="chan-name">GitHub</h3>
+            <p><strong>A public GitHub home for the Code Picker already exists</strong> — published Dec 18 — with the free <strong>2424</strong> code as the taste, so builders can try a real code hands-on.</p>
+            <p class="chan-status">Free taste live on GitHub — full sets stay paid.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- SCRUB PROMISE -->
+      <section class="scrub">
+        <h2>Sold Clean</h2>
+        <p>These codes were mastered on real work — then scrubbed before sale. Every set ships with synthetic examples only. What's <em>not</em> in any set:</p>
+        <ul>
+          <li><s>Client names</s></li>
+          <li><s>Claim numbers</s></li>
+          <li><s>Addresses</s></li>
+          <li><s>Anyone's private data</s></li>
+        </ul>
+        <p>The codes are the product. The people they were proven on stay private.</p>
+        <p>Audited Dec 18: the sellable core scanned clean — the dirt was in the work logs, and work logs never ship. One worked example in one code carried a real claim reference; it was replaced with a synthetic example in the LemDev copies.</p>
+      </section>
+
+      <!-- FOOTER -->
+      <footer>
+        <span class="soon">Sets open soon — mastering in progress</span>
+        <p class="brand">LemDev.com</p>
+        <p>Codes mastered from the Code Picker — 63 codes, verified on the page.</p>
+        <p>Building applications for more than 20 years.</p>
+      </footer>
+
+    </div>
+
+    <script>
+      // Duplicate the ticker track once so the loop is seamless.
+      (function () {
+        var track = document.getElementById('tickerTrack');
+        if (track) track.innerHTML += track.innerHTML;
+      })();
+    </script>
+  </body>
+</html>
