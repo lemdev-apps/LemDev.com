@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GitHub Trending — The README | LemDev</title>
+<meta name="description" content="Every GitHub repo featured in LemDev's GitHub Trending series, with verdicts and download links: jcode, Agentic Awesome Skills, knolo-core, ds4, VoiceStudio, anarlog — plus LemDev's own free codes. Trending is not proven: we test before we trust.">
+<meta name="author" content="LemDev">
+<meta name="theme-color" content="#08080c">
+<link rel="canonical" href="https://lemdev.com/github-trending">
+<meta property="og:title" content="GitHub Trending — The README | LemDev">
+<meta property="og:description" content="Grab the featured repos free on GitHub — and see LemDev's own free codes on the way through. Every repo, every verdict, every download link.">
+<meta property="og:url" content="https://lemdev.com/github-trending">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="LemDev">
+<meta property="og:image" content="https://opengraph.githubassets.com/1/1jehuang/jcode">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%230c0f14'/><text x='16' y='22' text-anchor='middle' font-family='system-ui' font-size='14' font-weight='700' fill='%233dd6c3'>L</text></svg>">
+<style>
+  :root{
+    --bg:#08080c; --panel:#12121b; --line:#262633; --ink:#f4f4f0; --muted:#a7a7b5;
+    --amber:#ffb340; --cyan:#38e1ff; --lime:#c6f135; --pink:#ff6ec7; --violet:#b18cff;
+    --radius:16px;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:"Barlow",system-ui,sans-serif;line-height:1.55}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 20px 64px}
+  header{padding:36px 0 4px;text-align:center}
+  .brand{font-family:"Barlow Condensed",sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-size:15px}
+  h1{font-family:"Barlow Condensed",sans-serif;font-size:clamp(40px,7.5vw,76px);line-height:.95;margin:10px 0 6px;text-transform:uppercase}
+  h1 .a{color:var(--amber)} h1 .b{color:var(--cyan)}
+  .tag{font-size:clamp(18px,3vw,24px);color:var(--ink);margin:6px 0 2px}
+  .sub{color:var(--muted);max-width:740px;margin:8px auto 0}
+  h2{font-family:"Barlow Condensed",sans-serif;font-size:clamp(30px,5vw,44px);text-transform:uppercase;letter-spacing:.03em;margin:52px 0 6px}
+  .lede{color:var(--muted);max-width:760px;margin:0 0 20px}
+  .badge{display:inline-block;font-weight:700;font-size:13px;letter-spacing:.08em;text-transform:uppercase;padding:4px 10px;border-radius:999px;background:var(--acc,var(--amber));color:#0c0f14;margin-bottom:10px}
+  .badge.watch{background:transparent;color:var(--acc,var(--amber));border:2px solid var(--acc,var(--amber))}
+  .badge.free{background:var(--cyan);color:#0c0f14}
+  .badge.paid{background:transparent;color:var(--ink);border:2px solid var(--line)}
+  a{color:var(--cyan)}
+  .btn{display:inline-block;background:var(--amber);color:#0c0f14;font-weight:700;text-decoration:none;padding:12px 20px;border-radius:12px;margin-top:10px;font-size:17px}
+  .btn.alt{background:var(--cyan)}
+  .btn.ghost{background:transparent;color:var(--cyan);border:2px solid var(--cyan)}
+  .btnrow{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
+  .btnrow .btn{margin-top:0;flex:1 1 180px;text-align:center}
+
+  /* HERO — the featured repo */
+  .hero{background:var(--panel);border:1px solid var(--line);border-radius:20px;overflow:hidden;margin-top:26px;border-top:8px solid var(--lime)}
+  .hero img.shot{width:100%;display:block;aspect-ratio:1200/630;object-fit:cover;background:#0c0f14}
+  .hero .body{padding:24px 26px 28px}
+  .hero h2{margin:0 0 4px;font-size:clamp(38px,6.5vw,64px)}
+  .hero .hot{font-size:clamp(18px,3vw,23px);margin:8px 0}
+  .hero p{color:var(--ink);margin:8px 0;max-width:820px}
+  .hero .fine{color:var(--muted);font-size:15px}
+
+  /* Repo switch cards */
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column}
+  .card img.shot{width:100%;display:block;aspect-ratio:1200/630;object-fit:cover;background:#0c0f14}
+  .card .body{padding:18px 20px 20px;display:flex;flex-direction:column;flex:1}
+  .card h3{font-family:"Barlow Condensed",sans-serif;font-size:30px;margin:2px 0 4px;text-transform:uppercase}
+  .card p{margin:8px 0;color:var(--ink)}
+  .card .fine{color:var(--muted);font-size:15px}
+  .card .btnrow{margin-top:auto;padding-top:10px}
+  .card .btn{font-size:16px;padding:11px 14px}
+
+  /* Episode shelf */
+  .eps{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+  .ep{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;text-decoration:none;color:var(--ink);display:block}
+  .ep img{width:100%;display:block;aspect-ratio:9/16;max-height:430px;object-fit:cover;background:#000}
+  .ep .titlecard{aspect-ratio:9/16;max-height:430px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:24px;background:linear-gradient(160deg,#101623,#0c0e06)}
+  .ep .titlecard .t1{font-family:"Barlow Condensed",sans-serif;font-size:34px;text-transform:uppercase;line-height:1.05}
+  .ep .titlecard .t2{color:var(--muted);margin-top:10px;font-size:16px}
+  .ep .cap{padding:14px 18px 16px}
+  .ep .cap b{font-size:18px}
+  .ep .cap span{display:block;color:var(--muted);font-size:15px;margin-top:2px}
+
+  .door{background:linear-gradient(150deg,#16202a,#0c0e06 75%);border:1px solid var(--line);border-radius:var(--radius);padding:26px;margin-top:20px}
+  footer{margin-top:56px;padding-top:20px;border-top:1px solid var(--line);color:var(--muted);text-align:center;font-size:15px}
+  .refrain{font-weight:700;color:var(--ink)}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div class="brand">LemDev — the masters of code</div>
+  <h1>GitHub <span class="a">Trending</span> <span class="b">— The README</span></h1>
+  <p class="tag">Saw it in the video? Get it here — free on GitHub.</p>
+  <p class="sub">Every featured repo, its verdict, and its download link, straight from the episodes. On the way through, take a look at LemDev's own free codes. <span class="refrain">Trending is not proven — we test before we trust, and we say so.</span></p>
+</header>
+
+<!-- ============ HERO: featured repo, latest episode ============ -->
+<section class="hero">
+  <img class="shot" src="https://opengraph.githubassets.com/1/1jehuang/jcode" alt="jcode on GitHub — high-performance coding agent harness written in Rust">
+  <div class="body">
+    <span class="badge" style="--acc:var(--pink);background:var(--pink)">Featured — Episode 2</span>
+    <span class="badge" style="--acc:var(--lime)">Our verdict: Try It</span>
+    <h2>jcode</h2>
+    <p class="hot">“High-performance coding agents. Run agents in parallel with one shared background process.” — the repo's own words.</p>
+    <p>A coding-agent harness written in Rust, built for heavy multi-agent work. In the maker's own bench, ten sessions together used about 62 MB of memory — a whole team of agents off one light process. That's why it led the episode.</p>
+    <p class="fine">From Episode 2 (Dec 21, 2026). We put jcode on our own test bench the same week — small, pinned, checkable jobs: proven. The full story is in the episode.</p>
+    <div class="btnrow">
+      <a class="btn" href="https://github.com/1jehuang/jcode">Get it on GitHub — free →</a>
+      <a class="btn alt" href="https://www.youtube.com/shorts/ixieE56Y6Xg">Watch our test →</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ OUR SHELF: free first ============ -->
+<h2>From LemDev — free first</h2>
+<p class="lede">Our own GitHub shelf. The free taste is the full thing, not a teaser — take it, use it, keep it. The paid doors are under it, labeled plain.</p>
+<div class="grid">
+
+  <div class="card">
+    <div class="body">
+      <span class="badge free">Free</span>
+      <h3>Code Picker — Free Taste</h3>
+      <p>The full <b>2424</b> code — review, then improve twice — free on our GitHub, plus the free SCRAPE9z taste. Short codes you type into your AI chat; each one is a complete work order with proof at the end.</p>
+      <div class="btnrow">
+        <a class="btn" href="https://github.com/lemdev-apps/code-picker">Get it on GitHub — free →</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="body">
+      <span class="badge free">Free</span>
+      <h3>HarvestHound — Free Checker</h3>
+      <p>“Sniffs out what they can harvest today — before they can read it tomorrow.” A post-quantum readiness checker for Mac, Windows and Linux: one file, no install, no admin, and a plain-words report. Free to run on your own machines.</p>
+      <div class="btnrow">
+        <a class="btn" href="https://github.com/lemdev-apps/harvesthound">Get it on GitHub — free →</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="body">
+      <span class="badge paid">Paid</span>
+      <h3>Code Picker Editions — $20</h3>
+      <p>11 editions of hand-checked prompt codes, $20 each — or the bundles: Starter $29 / Builder $79 / Full Library $199. Updates $2 a month, optional, never required.</p>
+      <div class="btnrow">
+        <a class="btn ghost" href="https://store.lemdev.com/">See the editions →</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="body">
+      <span class="badge paid">Paid</span>
+      <h3>Micro-Bites — from $5</h3>
+      <p>Single codes and mini sets, priced small: singles $5, minis $9. FIRE9z — the web-scraping master code from our own shelf — is a $5 single.</p>
+      <div class="btnrow">
+        <a class="btn ghost" href="https://buy.stripe.com/aFa00j0Ds1ae1ae1Os0k3b3q0B">Get FIRE9z — $5 →</a>
+        <a class="btn ghost" href="https://store.lemdev.com/">All Micro-Bites →</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="body">
+      <span class="badge paid">Paid</span>
+      <h3>HarvestHound Audit — $149</h3>
+      <p>The done-for-you version: we run the post-quantum check on your machine, explain every line in plain words, and hand you the signed-off report. $149 per machine.</p>
+      <div class="btnrow">
+        <a class="btn ghost" href="https://store.lemdev.com/">Book the audit →</a>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<!-- ============ EPISODE 2 SWITCH CARDS ============ -->
+<h2>Episode 2 — the rest of the haul</h2>
+<p class="lede">Dec 21, 2026. Skills were the theme — two of the three are about giving agents ready-made abilities. <a href="https://www.youtube.com/shorts/ixieE56Y6Xg">Watch Episode 2 →</a></p>
+<div class="grid">
+
+  <div class="card">
+    <img class="shot" src="https://opengraph.githubassets.com/1/sickn33/agentic-awesome-skills" alt="Agentic Awesome Skills on GitHub">
+    <div class="body">
+      <span class="badge" style="--acc:var(--lime)">Try It</span>
+      <h3>Agentic Awesome Skills</h3>
+      <p>A library of ready-made skills for coding agents — 3,800+ when we filmed it, 3,946+ and growing now — plus a local catalog that previews the plan before anything installs. Vet each skill first; the catalog itself says so.</p>
+      <p class="fine">sickn33/agentic-awesome-skills · MIT</p>
+      <div class="btnrow">
+        <a class="btn" href="https://github.com/sickn33/agentic-awesome-skills">Get it on GitHub →</a>
+        <a class="btn alt" href="https://www.youtube.com/shorts/ixieE56Y6Xg">Watch our test →</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <img class="shot" src="https://opengraph.githubassets.com/1/HiveForensics-AI/knolo-core" alt="knolo-core on GitHub">
+    <div class="body">
+      <span class="badge watch" style="--acc:var(--amber)">Watch It</span>
+      <h3>knolo-core</h3>
+      <p>“Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. No vector DB required.” Builder infrastructure, still early — that's why it's a watch, not a try.</p>
+      <p class="fine">HiveForensics-AI/knolo-core · Apache-2.0</p>
+      <div class="btnrow">
+        <a class="btn" href="https://github.com/HiveForensics-AI/knolo-core">Get it on GitHub →</a>
+        <a class="btn alt" href="https://www.youtube.com/shorts/ixieE56Y6Xg">Watch our test →</a>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<!-- ============ EPISODE 1 SWITCH CARDS ============ -->
+<h2>Episode 1 — the pilot haul</h2>
+<p class="lede">Dec 20, 2026. Three local-first tools from that day's trending list. <a href="https://www.youtube.com/shorts/WmcJIdhoEHM">Watch Episode 1 →</a></p>
+<div class="grid">
+
+  <div class="card">
+    <img class="shot" src="https://opengraph.githubassets.com/1/antirez/ds4" alt="ds4 on GitHub — DeepSeek 4 local inference engine">
+    <div class="body">
+      <span class="badge" style="--acc:var(--lime)">Try It</span>
+      <h3>ds4</h3>
+      <p>“The best way to run a few excellent large language models on consumer hardware” — a local inference engine for DeepSeek 4 Flash and PRO on Metal, CUDA and ROCm. Your machine, your model, no cloud.</p>
+      <p class="fine">antirez/ds4 · MIT</p>
+      <div class="btnrow">
+        <a class="btn" href="https://github.com/antirez/ds4">Get it on GitHub →</a>
+        <a class="btn alt" href="https://www.youtube.com/shorts/WmcJIdhoEHM">Watch our test →</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <img class="shot" src="https://opengraph.githubassets.com/1/debpalash/VoiceStudio" alt="VoiceStudio on GitHub — fully-local voice studio">
+    <div class="body">
+      <span class="badge" style="--acc:var(--lime)">Try It</span>
+      <h3>VoiceStudio</h3>
+      <p>“AI voice studio. On your device.” Clone, design, dub, dictate, transcribe and narrate in 646 languages — the open-source, fully-local alternative, with nothing phoning home.</p>
+      <p class="fine">debpalash/VoiceStudio · AGPL-3.0</p>
+      <div class="btnrow">
+        <a class="btn" href="https://github.com/debpalash/VoiceStudio">Get it on GitHub →</a>
+        <a class="btn alt" href="https://www.youtube.com/shorts/WmcJIdhoEHM">Watch our test →</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <img class="shot" src="https://opengraph.githubassets.com/1/fastrepl/anarlog" alt="anarlog on GitHub — local-first AI notepad for private meetings">
+    <div class="body">
+      <span class="badge watch" style="--acc:var(--amber)">Watch It</span>
+      <h3>anarlog</h3>
+      <p>“The local-first, open-source AI notepad for meetings.” It takes notes without sending a bot to join your call, transcribes on your machine, and keeps everything in a local database you can read.</p>
+      <p class="fine">fastrepl/anarlog · MIT</p>
+      <div class="btnrow">
+        <a class="btn" href="https://github.com/fastrepl/anarlog">Get it on GitHub →</a>
+        <a class="btn alt" href="https://www.youtube.com/shorts/WmcJIdhoEHM">Watch our test →</a>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<!-- ============ EPISODE SHELF ============ -->
+<h2>Watch the episodes</h2>
+<p class="lede">Two to three times a week: what blew up on GitHub, filtered to one lane — tools that run on your own machine.</p>
+<div class="eps">
+
+  <a class="ep" href="https://www.youtube.com/shorts/ixieE56Y6Xg">
+    <img src="https://i.ytimg.com/vi/ixieE56Y6Xg/oar2.jpg" alt="GitHub Trending Episode 2 — jcode, Agentic Awesome Skills, knolo-core">
+    <div class="cap"><b>Episode 2 — Dec 21, 2026</b><span>jcode · Agentic Awesome Skills · knolo-core</span></div>
+  </a>
+
+  <a class="ep" href="https://www.youtube.com/shorts/WmcJIdhoEHM">
+    <div class="titlecard">
+      <div class="t1">3 things blew up on GitHub today</div>
+      <div class="t2">— all of them run local —</div>
+    </div>
+    <div class="cap"><b>Episode 1 — Dec 20, 2026</b><span>ds4 · VoiceStudio · anarlog</span></div>
+  </a>
+
+</div>
+
+<footer>
+  <p class="refrain">LemDev builds local-first tools for small offices.</p>
+  <p><a href="mailto:desk@lemdev.com">desk@lemdev.com</a> · <a href="https://lemdev.com/">lemdev.com</a> · <a href="https://store.lemdev.com/">store.lemdev.com</a></p>
+  <p>Verdicts are the ones given in the episodes, as filmed. Repo links and screenshots verified live Dec 24, 2026.</p>
+</footer>
+
+</div>
+</body>
+</html>
