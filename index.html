@@ -3,19 +3,19 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>LemDev Desk — your AI desk follows you across rooms | LemDev</title>
-  <meta name="description" content="Cursor doesn't sync across rooms. LemDev Desk does — local models, knowledge, and agent context on your LAN. Starter free. Pro adds menu bar health and Smart Handoff.">
+  <title>LemDev Desk — Local AI Across Your Own Machines | LemDev</title>
+  <meta name="description" content="One local model, one knowledge base and working-thread handoff on your trusted LAN. Starter: free forever. Pro: free for 3 days, then $20.00/month.">
   <meta name="author" content="LemDev">
   <meta name="theme-color" content="#0c0f14">
   <link rel="canonical" href="https://lemdev.com/">
-  <meta property="og:title" content="LemDev Desk — same desk on any room">
-  <meta property="og:description" content="Starter is the free sample kit. Pro is the full desk — menu bar health, Smart Handoff, live dashboard.">
+  <meta property="og:title" content="LemDev Desk — Local AI Across Your Own Machines">
+  <meta property="og:description" content="One local model, one knowledge base, and one working thread across your own machines. Starter free forever. Pro free for 3 days, then $20.00/month.">
   <meta property="og:url" content="https://lemdev.com/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="LemDev">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="LemDev Desk — same desk on any room">
-  <meta name="twitter:description" content="Starter proves local AI sync works. Pro runs your desk — menu bar health, Smart Handoff, dashboard.">
+  <meta name="twitter:title" content="LemDev Desk — Local AI Across Your Own Machines">
+  <meta name="twitter:description" content="One local model, one knowledge base, and one working thread across your own machines. Starter free forever. Pro free for 3 days, then $20.00/month.">
   <meta property="og:image" content="https://lemdev.com/assets/og-cover.svg">
   <meta name="twitter:image" content="https://lemdev.com/assets/og-cover.svg">
   <link rel="preload" href="css/style.css" as="style">
@@ -28,10 +28,10 @@
     "name": "LemDev Desk",
     "applicationCategory": "DeveloperApplication",
     "operatingSystem": "macOS, Linux, Windows",
-    "description": "Starter sample kit + Pro desk health, Smart Handoff, and menu bar for local AI across rooms.",
+    "description": "Local AI across your own machines: one model, one knowledge base, and session handoff on your LAN. Starter free forever; Pro adds menu bar health, Smart Handoff, and dashboard.",
     "offers": [
       { "@type": "Offer", "name": "Starter", "price": "0", "priceCurrency": "USD" },
-      { "@type": "Offer", "name": "Pro", "price": "20", "priceCurrency": "USD", "priceValidUntil": "2026-12-31" }
+      { "@type": "Offer", "name": "Pro", "price": "20", "priceCurrency": "USD" }
     ],
     "author": { "@type": "Organization", "name": "LemDev", "url": "https://lemdev.com" },
     "codeRepository": "https://github.com/lemdev-apps/LemDesk"
@@ -47,39 +47,40 @@
       <a class="logo" href="/">LEM<span>dev</span></a>
       <button type="button" class="menu-btn" aria-label="Menu" aria-expanded="false">☰</button>
       <nav class="nav">
-        <a href="#problem" data-nav>The problem</a>
-        <a href="#features" data-nav>Features</a>
-        <a href="#rooms" data-nav>Rooms</a>
-        <a href="#how" data-nav>How it works</a>
-        <a href="#pro" data-nav>Starter vs Pro</a>
-        <a href="#start" data-nav>Get started</a>
-        <a href="#faq" data-nav>FAQ</a>
-        <a href="#we-code" data-nav>We code</a>
-        <a href="#more" data-nav>More from LemDev</a>
+        <a href="#desk" data-nav>LemDev Desk</a>
+        <a href="#how-it-works" data-nav>How it works</a>
+        <a href="#pricing" data-nav>Pricing</a>
         <a href="/demo.html">Demo</a>
-        <a class="nav-cta" href="/pricing.html#waitlist">Join Pro →</a>
+        <a href="https://github.com/lemdev-apps/LemDesk" rel="noopener noreferrer">GitHub</a>
+        <a href="https://store.lemdev.com">Store</a>
+        <a class="nav-cta" href="#get-started">Start free with Desk →</a>
       </nav>
     </div>
   </header>
 
   <main id="main">
-    <section class="hero">
+    <section class="hero" id="desk">
       <div class="wrap hero-grid">
         <div class="hero-copy reveal">
-          <p class="hero-badge">For devs with more than one desk</p>
-          <h1>Your AI setup<br><span class="gradient-text">shouldn't reset every room.</span></h1>
+          <p class="hero-badge">For developers who move between home, office and laptop</p>
+          <h1>One local AI setup.<br><span class="gradient-text">Across your own machines.</span></h1>
           <p class="lead">
-            You code at home, refine at the office, ship from a laptop—and every switch means re-explaining context to your agent. <strong>LemDev Desk</strong> keeps one local model, one knowledge base, and one thread across your LAN. <strong>Starter</strong> is the free sample. <strong>Pro</strong> is the desk you actually run.
+            LemDev Desk connects your development tools to one model and one knowledge base on your local network. Carry your working thread from one desk to the next with session handoff.
+          </p>
+          <p class="lead">
+            <strong>Starter:</strong> free forever.<br>
+            <strong>Pro:</strong> free for 3 days, then $20.00/month.
           </p>
           <div class="hero-actions">
-            <a class="btn btn-primary btn-lg" href="/demo.html">See the demo</a>
-            <a class="btn btn-ghost btn-lg" href="#start">Try Starter free</a>
-            <a class="btn btn-ghost btn-lg" href="/pricing.html#waitlist">Join Pro launch list</a>
+            <a class="btn btn-primary btn-lg" href="#get-started">Start free with Desk</a>
+            <a class="btn btn-ghost btn-lg" href="#watch-it-work">Watch it work</a>
+            <a class="btn btn-ghost btn-lg" href="https://github.com/lemdev-apps/LemDesk" rel="noopener noreferrer">View the open-source core</a>
           </div>
+          <p class="lead">Requires Python 3.10+ and a model server on a trusted LAN.</p>
           <ul class="hero-stats">
-            <li><strong>3 rooms</strong><span>one thread</span></li>
-            <li><strong>100%</strong><span>on your LAN</span></li>
-            <li><strong>$0</strong><span>Starter forever</span></li>
+            <li><strong>One model URL</strong><span>across your desktops</span></li>
+            <li><strong>Your machines</strong><span>model, knowledge and handoff stay home</span></li>
+            <li><strong>Open-source core</strong><span>public repo on GitHub</span></li>
           </ul>
           <div class="stack-badges reveal" aria-label="Compatible with">
             <span>Python</span>
@@ -98,413 +99,394 @@
             </div>
             <span class="terminal-live" aria-hidden="true">● live</span>
           </div>
-          <pre class="terminal-body" id="terminal-starter"><code><span class="t-line">$ git clone github.com/lemdev-apps/LemDesk.git</span>
-<span class="t-line">$ python3 lemdesk_auto.py --fast --skip-dmr-check</span>
+          <pre class="terminal-body" id="terminal-starter"><code><span class="t-line">$ git clone https://github.com/lemdev-apps/LemDesk.git</span>
+<span class="t-line">$ cd LemDesk</span>
 <span class="t-line t-dim">&nbsp;</span>
-<span class="t-line t-ok">✓ knowledge corpus refreshed</span>
-<span class="t-line t-ok">✓ RAG index rebuilt</span>
-<span class="t-line t-warn">✓ handoff.md — edit by hand</span>
-<span class="t-line t-ok">✓ MCP server ready for Cursor</span>
-<span class="t-line t-dim">&nbsp;</span>
-<span class="t-line t-accent">→ Sample kit ready. Try it free.</span></code></pre>
+<span class="t-line t-accent">→ Start with the open-source core. Read the repository setup instructions before syncing a desk.</span></code></pre>
           <pre class="terminal-body terminal-hidden" id="terminal-pro" hidden><code><span class="t-line">$ python3 -m lemdesk_pro menubar</span>
 <span class="t-line t-dim">&nbsp;</span>
-<span class="t-line t-ok">✓ menu bar health: 87/100 (A)</span>
-<span class="t-line t-ok">✓ dashboard → http://127.0.0.1:8765</span>
-<span class="t-line t-ok">✓ DMR · RAG · MCP · handoff — all green</span>
+<span class="t-line t-dim">Pro: menu bar health score · Smart Handoff desk packs · local dashboard · one-click sync</span>
 <span class="t-line t-dim">&nbsp;</span>
-<span class="t-line">$ python3 -m lemdesk_pro smart-handoff</span>
-<span class="t-line t-ok">✓ desk pack + paste-ready agent prompt</span>
-<span class="t-line t-dim">&nbsp;</span>
-<span class="t-line t-accent">→ Open Cursor in the office. Same thread.</span></code></pre>
+<span class="t-line t-accent">→ Pro: free for 3 days, then $20.00/month. See pricing below.</span></code></pre>
         </div>
       </div>
     </section>
 
-    <section id="watch" class="section"><div class="wrap wrap-narrow" style="text-align:center"><h2 class="reveal">Watch It Work</h2><p class="section-intro reveal">You type the code. The AI does the job. One typed line builds the map, runs the proof, and turns the red marks green.</p><div class="reveal" style="max-width:360px;margin:0 auto;position:relative;width:100%;aspect-ratio:16/9;overflow:hidden;border-radius:12px"><iframe src="https://www.youtube.com/embed/_O5ziY2pE2E" title="Watch It Work" style="position:absolute;inset:0;width:100%;height:100%;border:0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe></div><p class="reveal" style="margin-top:1rem"><a class="btn btn-primary" href="https://store.lemdev.com">Start free with 2424 →</a></p></div></section><section id="problem" class="section">
+    <section id="watch-it-work" class="section">
+      <div class="wrap wrap-narrow">
+        <p class="eyebrow reveal">Watch it work</p>
+        <h2 class="reveal">Watch LemDev Desk work.</h2>
+        <p class="section-intro reveal">Watch the LemDev Desk demo.</p>
+        <div class="reveal" style="max-width:360px;margin:0 auto 1.5rem;position:relative;width:100%;aspect-ratio:16/9;overflow:hidden;border-radius:12px"><iframe src="https://www.youtube.com/embed/_O5ziY2pE2E" title="Watch It Work" style="position:absolute;inset:0;width:100%;height:100%;border:0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe></div>
+        <p class="reveal">Desk adds handoff files, local knowledge access and configuration sync to the tools you use.</p>
+        <p class="reveal"><strong>Cursor chat history is not natively synced.</strong></p>
+        <p class="reveal"><a class="btn btn-ghost" href="#get-started">View the setup</a></p>
+        <div class="problem-solution reveal">
+          <p><strong>Try Code Picker with 2424.</strong> 2424 is a free code and an entry into the Code Picker library in the LemDev store.</p>
+          <p><a class="btn btn-ghost" href="https://store.lemdev.com/chat">Find free code 2424</a></p>
+        </div>
+      </div>
+    </section>
+
+    <section id="the-problem" class="section">
       <div class="wrap wrap-narrow">
         <p class="eyebrow reveal">The problem</p>
-        <h2 class="reveal">Every room is a cold start.</h2>
-        <p class="section-intro reveal">Cursor doesn't sync chat history across machines. Cloud AI doesn't know your local docs. And nobody wants to re-configure models, MCP servers, and skills every time they change desks.</p>
+        <h2 class="reveal">Moving desks should not mean starting over.</h2>
+        <p class="section-intro reveal">When you change machines, it can mean rebuilding your AI setup and recovering the context of your work. Desk connects the pieces on your own network.</p>
         <div class="pain-grid reveal">
           <article class="pain-card">
             <h3>Lost context</h3>
-            <p>You spent an hour in a thread at home. At the office, the agent has no idea what you were building.</p>
+            <p>A working thread is useful only if you can pick it back up. Desk gives you a way to capture it before you leave.</p>
           </article>
           <article class="pain-card">
             <h3>Repeated setup</h3>
-            <p>Model URL, MCP config, skills, RAG corpus—copy-pasted or rebuilt from memory every switch.</p>
+            <p>Point your development tools at the same local model and sync your agent configuration.</p>
           </article>
           <article class="pain-card">
-            <h3>Cloud lock-in</h3>
-            <p>SaaS desks charge per seat and send your prompts elsewhere. Local models deserve local continuity.</p>
+            <h3>Depending on a cloud setup</h3>
+            <p>Desk is not a cloud service. Your model, knowledge and Desk workspace run on your own machines.</p>
           </article>
         </div>
-        <p class="problem-solution reveal"><strong>LemDev Desk's job:</strong> wire your LAN so model, knowledge, and agent context travel with you—not through a cloud, through files and endpoints you own.</p>
       </div>
     </section>
 
-    <section id="pro" class="pro-banner section-alt">
-      <div class="wrap pro-banner-grid reveal">
-        <div>
-          <p class="eyebrow">Why two tiers</p>
-          <h2>Starter proves it.<br>Pro makes it effortless.</h2>
-          <p class="section-intro">Open source gets you in the door—one afternoon to see local desk sync work. Pro is what converts curiosity into a daily habit: health at a glance, handoff in one click, sync without opening a terminal.</p>
-        </div>
-        <div class="pro-contrast">
-          <div class="pro-contrast-col">
-            <h3>Starter <span class="pro-tag sample">Sample</span></h3>
-            <div class="power-bars" aria-hidden="true">
-              <div class="power-bar"><span>Sync</span><div class="track"><i style="width:70%"></i></div></div>
-              <div class="power-bar"><span>Handoff</span><div class="track"><i style="width:35%"></i></div></div>
-              <div class="power-bar"><span>Visibility</span><div class="track"><i style="width:20%"></i></div></div>
-            </div>
-            <ul>
-              <li>CLI sync + RAG corpus</li>
-              <li>MCP doc search in Cursor</li>
-              <li>Manual session handoff .md</li>
-              <li>Supervisor scripts</li>
-            </ul>
-            <a class="btn btn-ghost btn-block" href="#start">Try Starter free</a>
-          </div>
-          <div class="pro-contrast-col pro-contrast-featured">
-            <h3>Pro <span class="pro-tag power">Full power</span></h3>
-            <div class="power-bars pro-bars" aria-hidden="true">
-              <div class="power-bar"><span>Sync</span><div class="track"><i style="width:100%"></i></div></div>
-              <div class="power-bar"><span>Handoff</span><div class="track"><i style="width:100%"></i></div></div>
-              <div class="power-bar"><span>Visibility</span><div class="track"><i style="width:100%"></i></div></div>
-            </div>
-            <ul>
-              <li><strong>Menu bar</strong> — live desk health</li>
-              <li><strong>Smart Handoff</strong> — paste-ready agent prompt</li>
-              <li><strong>Dashboard</strong> — DMR, RAG, MCP at a glance</li>
-              <li>One-click sync from the menu bar</li>
-            </ul>
-            <a class="btn btn-primary btn-block" href="/pricing.html">Join Pro launch list</a>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="features" class="section-alt">
+    <section id="how-it-works" class="section-alt">
       <div class="wrap">
         <p class="eyebrow reveal">The stack</p>
-        <h2 class="reveal">Six pieces. One desk.</h2>
-        <p class="section-intro reveal">Starter ships all of this free. Each piece solves one part of the multi-room problem—together they replace the re-setup ritual.</p>
+        <h2 class="reveal">Six pieces of one local setup.</h2>
+        <p class="section-intro reveal">Each part has a job.</p>
         <div class="grid-3">
           <article class="card reveal">
             <div class="card-icon" aria-hidden="true">◎</div>
             <h3>One model URL</h3>
-            <p><strong>Why:</strong> Stop installing models on every machine.</p>
-            <p>Point every desktop at one OpenAI-compatible endpoint on your LAN—<code>:12434/engines/v1</code>.</p>
+            <p>Point every desktop at one OpenAI-compatible model endpoint on your LAN.</p>
           </article>
           <article class="card reveal">
             <div class="card-icon" aria-hidden="true">⌕</div>
             <h3>Auto knowledge</h3>
-            <p><strong>Why:</strong> Your docs should follow you, not live in one laptop.</p>
-            <p>Refresh a local RAG corpus in seconds. MCP tools in Cursor query <em>your</em> markdown—not a vendor cloud.</p>
+            <p>Keep a local RAG corpus refreshed in seconds. Query it through MCP in Cursor.</p>
           </article>
           <article class="card reveal">
             <div class="card-icon" aria-hidden="true">⇄</div>
             <h3>Session handoff</h3>
-            <p><strong>Why:</strong> Cursor won't carry the thread. We will.</p>
-            <p>Capture what you were doing before you leave. Open it on the next machine and continue.</p>
+            <p>Capture your working thread before leaving. Open the handoff on the next machine.</p>
           </article>
           <article class="card reveal">
             <div class="card-icon" aria-hidden="true">⚙</div>
             <h3>Agent sync</h3>
-            <p><strong>Why:</strong> Skills and MCP configs shouldn't be per-machine.</p>
-            <p>Sync rules, skills, and MCP configs across Cursor, Claude, and other tools on your network.</p>
+            <p>Sync skills, rules and MCP configurations across Cursor, Claude and other tools on your network.</p>
           </article>
           <article class="card reveal">
             <div class="card-icon" aria-hidden="true">◈</div>
-            <h3>Shared chat UI</h3>
-            <p><strong>Why:</strong> Optional shared history on the LAN.</p>
-            <p>Browser UI on your model server—chat history on the network, not trapped on one laptop.</p>
+            <h3>Shared chat</h3>
+            <p>Use the optional browser chat on your model server. Its history stays on your LAN.</p>
           </article>
           <article class="card reveal">
             <div class="card-icon" aria-hidden="true">⬡</div>
             <h3>Local supervisor</h3>
-            <p><strong>Why:</strong> Multi-agent workflows without sending data out.</p>
-            <p>YAML agents + RAG over your corpus. Your stack, your hardware, your data.</p>
+            <p>Use YAML agents with RAG over your own knowledge corpus.</p>
           </article>
         </div>
-        <div class="flow reveal">
-          <span>Model server</span>
-          <span class="arrow">→</span>
-          <span>LAN</span>
-          <span class="arrow">→</span>
-          <span>Cursor / Claude</span>
-          <span class="arrow">→</span>
-          <span>LemDev Desk sync</span>
-          <span class="arrow">→</span>
-          <span>Next room</span>
-        </div>
+        <p class="problem-solution reveal"><strong>What Desk does not do:</strong> Desk does not replace Cursor or Claude. It connects them to your local model and knowledge. It does not natively sync Cursor chat history.</p>
+        <p class="reveal"><a class="btn btn-ghost" href="https://github.com/lemdev-apps/LemDesk" rel="noopener noreferrer">See the open-source core</a></p>
       </div>
     </section>
 
-    <section id="rooms">
+    <section id="desk-handoff" class="section">
       <div class="wrap">
         <p class="eyebrow reveal">The journey</p>
-        <h2 class="reveal">Three desks. One thread.</h2>
-        <p class="section-intro reveal">This is the story you tell when you demo it: leave home with context saved, arrive at the office with zero re-setup, update on the road.</p>
+        <h2 class="reveal">Three desks. One handoff at a time.</h2>
+        <p class="section-intro reveal">[EXAMPLE] A developer moves between machines on a trusted local network.</p>
         <div class="rooms-grid">
           <article class="room-card reveal">
-            <div class="room-label">Room 1 · Home</div>
-            <h3>Deep work</h3>
-            <p>Model server runs. One sync command rebuilds RAG and runbooks. You ship features with local docs in context.</p>
-            <div class="room-file">Smart Handoff → saved</div>
+            <div class="room-label">Desk 1 · Home</div>
+            <h3>Home</h3>
+            <p>[EXAMPLE] Work with the local model and knowledge in Cursor. Capture the thread before leaving.</p>
+            <div class="room-file">Capture the thread →</div>
           </article>
           <article class="room-card room-active reveal">
-            <div class="room-label">Room 2 · Office</div>
-            <h3>Zero re-setup</h3>
-            <p>Same repo, same LAN model URL, paste the handoff prompt. Cursor picks up mid-thread—your friends notice.</p>
-            <div class="room-file">Agent context → loaded</div>
+            <div class="room-label">Desk 2 · Office</div>
+            <h3>Office</h3>
+            <p>[EXAMPLE] Open the captured handoff on the next machine. Use the same model URL and local knowledge.</p>
+            <div class="room-file">Open the handoff →</div>
           </article>
           <article class="room-card reveal">
-            <div class="room-label">Room 3 · Travel</div>
-            <h3>Keep shipping</h3>
-            <p>VPN or LAN extend. Menu bar shows desk health. Update handoff before you land.</p>
-            <div class="room-file">Desk pack → updated</div>
+            <div class="room-label">Desk 3 · Laptop</div>
+            <h3>Laptop</h3>
+            <p>[EXAMPLE] Pick up the handoff on a laptop connected to the trusted LAN.</p>
+            <div class="room-file">Open the handoff →</div>
           </article>
         </div>
+        <p class="problem-solution reveal">Your working thread travels through a handoff. This is not live Cursor chat history sync. Desk requires a model server on a trusted LAN.</p>
       </div>
     </section>
 
-    <section id="how">
+    <section id="setup-steps" class="section">
       <div class="wrap">
         <p class="eyebrow reveal">Onboarding</p>
-        <h2 class="reveal">Live in four steps</h2>
-        <p class="section-intro reveal">No SaaS signup. No cloud account. Python + a model server on a trusted LAN—that's the whole requirement.</p>
+        <h2 class="reveal">Set up Desk in four steps.</h2>
+        <p class="section-intro reveal">Requires Python 3.10+ and a model server on a trusted LAN.</p>
         <ol class="steps">
           <li class="reveal">
             <div>
-              <strong>Run models once</strong>
-              <p>One machine hosts your OpenAI-compatible API (Docker Model Runner on <code>:12434</code> works great). Every other desk points at it.</p>
+              <strong>Run your model server</strong>
+              <p>Use one OpenAI-compatible model endpoint on your local network.</p>
             </div>
           </li>
           <li class="reveal">
             <div>
               <strong>Sync the desk</strong>
-              <p><code>lemdesk_auto.py --fast</code> rebuilds knowledge, RAG, runbooks, and a handoff template—your desk's memory on disk.</p>
+              <p>Follow the repository instructions to set up Desk and its local configuration.</p>
             </div>
           </li>
           <li class="reveal">
             <div>
               <strong>Wire Cursor</strong>
-              <p>Set base URL to your server IP. Add LemDev Desk MCP so agents search your local corpus, not the web.</p>
+              <p>Connect Cursor to the model and query your local knowledge through MCP.</p>
             </div>
           </li>
           <li class="reveal">
             <div>
-              <strong>Hand off &amp; move</strong>
-              <p>Before you switch rooms: Smart Handoff (Pro) or session handoff (Starter). Paste in the next Cursor. Same thread.</p>
+              <strong>Hand off and move</strong>
+              <p>Capture a working thread. Open it on the next machine.</p>
             </div>
           </li>
         </ol>
+        <p class="reveal"><a class="btn btn-ghost" href="https://github.com/lemdev-apps/LemDesk" rel="noopener noreferrer">Read the setup instructions</a></p>
       </div>
     </section>
 
-    <section id="compare" class="section-alt">
+    <section id="local-first" class="section-alt">
       <div class="wrap">
         <p class="eyebrow reveal">Positioning</p>
-        <h2 class="reveal">Cloud desk vs LemDev Desk</h2>
-        <p class="section-intro reveal">We're not competing with Cursor or Claude—we're the glue between your rooms and your local stack.</p>
+        <h2 class="reveal">A local desk, not a cloud service.</h2>
+        <p class="section-intro reveal">Desk is for developers who want their model, knowledge and working context on their own machines.</p>
         <div class="compare-table reveal">
           <div class="compare-head">
-            <span></span>
-            <span>Typical cloud AI</span>
-            <span class="highlight-col">LemDev Desk</span>
+            <span>What matters</span>
+            <span class="highlight-col" style="grid-column: 2 / 4;">LemDev Desk</span>
           </div>
           <div class="compare-row">
-            <span>Data stays on your LAN</span>
-            <span class="no">✕</span>
-            <span class="yes">✓</span>
+            <span>Where it runs</span>
+            <span style="grid-column: 2 / 4;">Your own machines on a trusted LAN</span>
           </div>
           <div class="compare-row">
-            <span>Same setup every room</span>
-            <span class="no">Partial</span>
-            <span class="yes">✓</span>
+            <span>Model access</span>
+            <span style="grid-column: 2 / 4;">One OpenAI-compatible endpoint</span>
           </div>
           <div class="compare-row">
-            <span>Local doc search (MCP/RAG)</span>
-            <span class="no">✕</span>
-            <span class="yes">✓</span>
+            <span>Desk configuration</span>
+            <span style="grid-column: 2 / 4;">Sync skills, rules and MCP configs</span>
           </div>
           <div class="compare-row">
-            <span>Cross-room agent handoff</span>
-            <span class="no">✕</span>
-            <span class="yes">✓</span>
+            <span>Document search</span>
+            <span style="grid-column: 2 / 4;">Local RAG; query through MCP in Cursor</span>
           </div>
           <div class="compare-row">
-            <span>Open source core</span>
-            <span class="no">✕</span>
-            <span class="yes">✓</span>
+            <span>Cross-desk work</span>
+            <span style="grid-column: 2 / 4;">Capture and open a session handoff</span>
           </div>
           <div class="compare-row">
-            <span>Starter cost</span>
-            <span class="no">$$$</span>
-            <span class="yes">$0</span>
+            <span>Shared chat</span>
+            <span style="grid-column: 2 / 4;">Optional browser chat with history on the LAN</span>
+          </div>
+          <div class="compare-row">
+            <span>Source</span>
+            <span style="grid-column: 2 / 4;">Open-source core in a public repo</span>
+          </div>
+          <div class="compare-row">
+            <span>Entry price</span>
+            <span style="grid-column: 2 / 4;">Starter: free forever</span>
+          </div>
+          <div class="compare-row">
+            <span>Account</span>
+            <span style="grid-column: 2 / 4;">No SaaS signup. No cloud account.</span>
           </div>
         </div>
-        <p class="compare-note reveal">Pro is free for 3 days, then $20.00/mo, for menu bar, Smart Handoff, and dashboard—<a href="/pricing.html">see pricing</a>.</p>
+        <p class="compare-note reveal">No cloud service is needed for Desk itself.</p>
       </div>
     </section>
 
-    <section id="who" class="section">
+    <section id="who-its-for" class="section">
       <div class="wrap">
         <p class="eyebrow reveal">Who it's for</p>
-        <h2 class="reveal">Built for a specific kind of developer</h2>
+        <h2 class="reveal">Built for developers with more than one desk.</h2>
         <div class="who-grid reveal">
           <article class="who-card">
             <h3>Multi-room builders</h3>
-            <p>Home studio + office + laptop. You want one thread, not three cold starts.</p>
+            <p>You move between your own machines and want to carry a working thread with you.</p>
           </article>
           <article class="who-card">
             <h3>Local-first engineers</h3>
-            <p>Docker Model Runner, Ollama, or LAN endpoints—you refuse to rent your own GPU in the cloud.</p>
+            <p>You run a model server on a trusted network and want a local knowledge base.</p>
           </article>
           <article class="who-card">
-            <h3>Cursor / MCP power users</h3>
-            <p>Skills, rules, doc search, agents—you need that config portable across machines.</p>
+            <h3>Cursor and MCP users</h3>
+            <p>You want your local model, knowledge and agent configuration connected to the tools you already use.</p>
           </article>
           <article class="who-card">
-            <h3>Indie &amp; side-project devs</h3>
-            <p>Starter is free forever. Pro costs less than most SaaS seats—and you own the data.</p>
+            <h3>Indie developers</h3>
+            <p>You want to work from more than one machine without adding a Desk cloud account.</p>
           </article>
         </div>
+        <p class="problem-solution reveal">Desk is a fit if you have Python 3.10+ and a model server on a trusted LAN.</p>
+        <p class="reveal"><a class="btn btn-ghost" href="#pricing">Choose Starter or Pro</a></p>
       </div>
     </section>
 
-    <section id="start">
+    <section id="get-started" class="section">
       <div class="wrap">
         <p class="eyebrow reveal">Get started</p>
-        <h2 class="reveal">Clone. Sync. Go.</h2>
-        <p class="section-intro reveal">Under five minutes on a trusted LAN with Python 3.10+ and a model server.</p>
+        <h2 class="reveal">Start with the free core.</h2>
+        <p class="section-intro reveal">You need Python 3.10+ and a model server on a trusted LAN. Open the public repository and follow the setup instructions. No SaaS signup. No cloud account.</p>
         <div class="code-block reveal">
           <div class="code-header">
             <span>Terminal</span>
-            <button type="button" class="copy-btn" data-copy="# Clone LemDev Desk Starter (free sample)
+            <button type="button" class="copy-btn" data-copy="# Clone LemDev Desk (open-source core)
 git clone https://github.com/lemdev-apps/LemDesk.git
 cd LemDesk
-pip install -r requirements.txt
 
-# Starter: one-shot sync
-python3 lemdesk_auto.py --fast --skip-dmr-check
-
-# Pro: menu bar + dashboard
-python3 -m lemdesk_pro menubar
-
-# Cursor OpenAI Base URL: http://&lt;server-ip&gt;:12434/engines/v1">Copy</button>
+# Then follow the setup instructions in the repository.">Copy</button>
           </div>
-          <pre><code># Clone LemDev Desk Starter (free sample)
+          <pre><code># Clone LemDev Desk (open-source core)
 git clone https://github.com/lemdev-apps/LemDesk.git
 cd LemDesk
-pip install -r requirements.txt
 
-# Starter: one-shot sync
-python3 lemdesk_auto.py --fast --skip-dmr-check
-
-# Pro: menu bar + dashboard (after Starter sync)
-python3 -m lemdesk_pro menubar
-
-# Point Cursor → OpenAI Base URL
-# http://&lt;server-ip&gt;:12434/engines/v1</code></pre>
+# Then follow the setup instructions in the repository.</code></pre>
         </div>
         <div class="start-actions reveal">
-          <a class="btn btn-primary btn-lg" href="/pricing.html#waitlist">Join Pro launch list</a>
-          <a class="btn btn-ghost btn-lg" href="https://github.com/lemdev-apps/LemDesk" rel="noopener noreferrer">Clone Starter free</a>
-          <a class="btn btn-ghost btn-lg" href="/demo.html">See demo</a>
+          <a class="btn btn-primary btn-lg" href="https://github.com/lemdev-apps/LemDesk" rel="noopener noreferrer">Open LemDev Desk on GitHub</a>
+          <a class="btn btn-ghost btn-lg" href="#pricing">Compare Starter and Pro</a>
         </div>
       </div>
     </section>
 
-    <section id="faq" class="section-alt">
+    <section id="pricing" class="section-alt">
+      <div class="wrap">
+        <p class="eyebrow reveal">Pricing</p>
+        <h2 class="reveal">Choose the desk setup you want.</h2>
+        <div class="pricing-grid reveal">
+          <article class="pricing-card">
+            <p class="pricing-tier">Starter</p>
+            <p class="pricing-subtier">The free core</p>
+            <div class="pricing-price"><span class="amount">$0</span><span class="period">forever</span></div>
+            <p class="pricing-blurb">Use CLI scripts, MCP and manual handoff Markdown.</p>
+            <ul class="pricing-features">
+              <li>CLI scripts</li>
+              <li>MCP</li>
+              <li>Manual handoff Markdown</li>
+            </ul>
+            <a class="btn btn-ghost btn-block" href="https://github.com/lemdev-apps/LemDesk" rel="noopener noreferrer">Get Starter →</a>
+          </article>
+
+          <article class="pricing-card pricing-featured">
+            <p class="pricing-badge">Full power</p>
+            <p class="pricing-tier">Pro</p>
+            <p class="pricing-subtier">The desk you live in</p>
+            <div class="pricing-price"><span class="amount">$20</span><span class="period">/mo</span></div>
+            <p class="pricing-blurb">Use the menu bar health score, Smart Handoff desk packs, local dashboard and one-click sync.</p>
+            <ul class="pricing-features">
+              <li><strong>Menu bar</strong> — live health score</li>
+              <li><strong>Smart Handoff</strong> — desk packs</li>
+              <li><strong>Local dashboard</strong></li>
+              <li>One-click sync</li>
+            </ul>
+            <a class="btn btn-primary btn-block" href="https://buy.stripe.com/9B6dR9fymaKO8cQ2sbb3q1j">Start Pro — free for 3 days, then $20.00/month</a>
+            <p class="pricing-note">Free for 3 days, then $20.00/month · Your license key arrives by email the same day, from a person · Cancel anytime by emailing desk@lemdev.com — a person handles it</p>
+          </article>
+        </div>
+        <p class="reveal" style="margin-top: 1.5rem;">Questions about getting started with Pro? <a href="mailto:desk@lemdev.com">desk@lemdev.com</a></p>
+        <p class="reveal"><a href="/pricing.html">See the full pricing page →</a></p>
+      </div>
+    </section>
+
+    <section id="faq" class="section">
       <div class="wrap wrap-narrow">
         <p class="eyebrow reveal">FAQ</p>
-        <h2 class="reveal">Common questions</h2>
+        <h2 class="reveal">Questions about LemDev Desk</h2>
         <div class="faq-list reveal">
           <details class="faq-item" open>
-            <summary>Who is LemDev Desk for?</summary>
-            <p>Developers who work across multiple machines, run local or LAN models, and use Cursor or Claude with MCP. If you only use one laptop with cloud AI only, you probably don't need us. If you have three desks and hate re-setup, you do.</p>
+            <summary>Who is Desk for?</summary>
+            <p>Developers who use more than one machine and want a shared local AI setup: one model endpoint, local knowledge and a way to carry work between desks.</p>
           </details>
           <details class="faq-item">
-            <summary>Is LemDev Desk a cloud service?</summary>
-            <p>No. Everything runs on your machines. LemDev provides scripts and templates you run yourself.</p>
+            <summary>Is Desk a cloud service?</summary>
+            <p>No. Desk runs on your own machines on a trusted LAN. The optional browser chat is hosted on your model server, with its history on the LAN.</p>
           </details>
           <details class="faq-item">
             <summary>Does it replace Cursor or Claude?</summary>
-            <p>No. It wires your existing tools to <em>your</em> local model and <em>your</em> local knowledge.</p>
+            <p>No. Desk connects your tools to your local model and knowledge. It syncs skills, rules and MCP configurations across Cursor, Claude and other tools on your network.</p>
           </details>
           <details class="faq-item">
-            <summary>Is it affiliated with Docker or any AI vendor?</summary>
-            <p>No. LemDev Desk is an independent project from LemDev. You choose which third-party tools to use.</p>
+            <summary>Is LemDev Desk affiliated with Docker or an AI vendor?</summary>
+            <p>No. LemDev Desk is not affiliated with Docker or any AI vendor.</p>
           </details>
           <details class="faq-item">
-            <summary>What's the difference between Starter and Pro?</summary>
-            <p><strong>Starter</strong> is the free sample kit—CLI scripts, MCP, manual handoff markdown. It proves local desk sync works. <strong>Pro</strong> is the daily driver: menu bar health score, Smart Handoff desk packs, local dashboard, and one-click sync. Same open core; Pro adds the polish you actually live in.</p>
+            <summary>What is included in Starter and Pro?</summary>
+            <p>Starter includes CLI scripts, MCP and manual handoff Markdown. Pro includes a menu bar health score, Smart Handoff desk packs, a local dashboard and one-click sync.</p>
           </details>
           <details class="faq-item">
             <summary>What does it cost?</summary>
-            <p>Starter stays free forever. <a href="/pricing.html">LemDev Desk Pro</a> is free for 3 days, then $20.00/month. Extra code packs cost more—you only pay for the codes you add.</p>
+            <p>Starter: free forever. Pro: free for 3 days, then $20.00/month. <a href="/pricing.html">See pricing</a>.</p>
           </details>
           <details class="faq-item">
-            <summary>Is chat history synced in Cursor?</summary>
-            <p>Not natively. LemDev Desk adds handoff files, optional shared browser chat, and config sync—not full Cursor cloud parity.</p>
+            <summary>Does it sync Cursor chat history?</summary>
+            <p>No. Cursor chat history is not natively synced. Desk adds handoff files, optional shared browser chat and configuration sync.</p>
+          </details>
+          <details class="faq-item">
+            <summary>What do I need to run it?</summary>
+            <p>Python 3.10+ and a model server on a trusted LAN.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Is the source public?</summary>
+            <p>The core is open source. The public repository is at <a href="https://github.com/lemdev-apps/LemDesk" rel="noopener noreferrer">github.com/lemdev-apps/LemDesk</a>.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Do I need an account for Desk?</summary>
+            <p>No SaaS signup and no cloud account are required for Desk.</p>
           </details>
         </div>
+        <p class="reveal" style="margin-top: 1.5rem;">Still have a question? <a href="mailto:desk@lemdev.com">desk@lemdev.com</a></p>
+        <p class="reveal">
+          <a class="btn btn-ghost" href="https://github.com/lemdev-apps/LemDesk" rel="noopener noreferrer">View the public repository</a>
+          <a class="btn btn-ghost" href="#setup-steps">Revisit setup requirements</a>
+        </p>
       </div>
     </section>
 
-    <section id="we-code" class="section">
-      <div class="wrap wrap-narrow">
-        <p class="eyebrow reveal">Custom development</p>
-        <h2 class="reveal">We code.</h2>
-        <p class="section-intro reveal">If you need custom coding, tap in to a Master Coder with many years of building apps across multi-million-line systems. LemDev.com — building applications for more than 20 years.</p>
-        <p class="reveal">Tell us what you are building and where it hurts. Jobs are quoted one at a time — no shelf price, because no two builds are the same job.</p>
-        <div class="hero-actions reveal">
-          <a class="btn btn-primary btn-lg" href="mailto:hello@lemdev.com?subject=Custom%20development%20%E2%80%94%20LemDev">Start with an email</a>
-        </div>
-      </div>
-    </section>
-
-    <section id="more" class="section-alt">
-      <div class="wrap">
-        <p class="eyebrow reveal">More from LemDev</p>
-        <h2 class="reveal">One store for everything else.</h2>
-        <p class="section-intro reveal">LemDev Desk is the hero here. The rest of the shelf lives in the store — guides, software, and code sets, with prices on the page and delivery stated plainly.</p>
-        <div class="grid-3">
-          <article class="card reveal">
-            <div class="card-icon" aria-hidden="true">▦</div>
-            <h3>Code Sets</h3>
-            <p>The LemDev prompt-code library — 58 codes in 10 editions, every code with its talker video.</p>
-            <p><a href="https://store.lemdev.com/">See them in the store →</a></p>
-          </article>
-          <article class="card reveal">
-            <div class="card-icon" aria-hidden="true">⬡</div>
-            <h3>SnapStep</h3>
-            <p>A digital business card with your QR code — snap your card out, their info steps back in.</p>
-            <p><a href="https://lemdev.com/snapstep">See SnapStep →</a></p>
-          </article>
-          <article class="card reveal">
-            <div class="card-icon" aria-hidden="true">◎</div>
-            <h3>Guides &amp; software</h3>
-            <p>Plain-words guides, PAOS, LemIntake, and more — one front door, honest delivery terms.</p>
-            <p><a href="https://store.lemdev.com/">Open the store →</a></p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="cta-banner">
+    <section id="custom-development" class="cta-banner">
       <div class="wrap cta-inner reveal">
         <div>
-          <h2>Stop re-setting up every room.</h2>
-          <p>Try Starter tonight. Join Pro when you're ready to live in it.</p>
+          <h2>Need a custom build?</h2>
+          <p>LemDev is a small software shop run by a person. Custom development is quoted one build at a time. Tell us what you need the software to do.</p>
         </div>
         <div class="cta-actions">
-          <a class="btn btn-primary btn-lg" href="/pricing.html#waitlist">Join Pro launch list</a>
-          <a class="btn btn-ghost btn-lg" href="/demo.html">Watch the demo</a>
+          <a class="btn btn-primary btn-lg" href="mailto:desk@lemdev.com">Email desk@lemdev.com</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="more-from-lemdev" class="section">
+      <div class="wrap">
+        <p class="eyebrow reveal">More from LemDev</p>
+        <h2 class="reveal">More from the LemDev store</h2>
+        <p class="section-intro reveal">The rest of the shelf lives in the store — guides, software, and code sets, with prices on the page and delivery stated plainly.</p>
+        <div class="grid-3">
+          <article class="card reveal">
+            <h3>Code Sets</h3>
+            <p>95 codes in 17 editions. Start with the free code 2424, your entry into the Code Picker library.</p>
+            <p style="margin-top: 1rem;"><a class="btn btn-ghost" href="https://store.lemdev.com">Explore Code Sets</a></p>
+          </article>
+          <article class="card reveal">
+            <h3>SnapStep</h3>
+            <p>A digital business card with your QR code — snap your card out, their info steps back in.</p>
+            <p style="margin-top: 1rem;"><a class="btn btn-ghost" href="https://store.lemdev.com/snapstep">See SnapStep</a></p>
+          </article>
+          <article class="card reveal">
+            <h3>Guides &amp; software</h3>
+            <p>Plain-words guides, PAOS, LemIntake, and more — one front door, honest delivery terms.</p>
+            <p style="margin-top: 1rem;"><a class="btn btn-ghost" href="https://store.lemdev.com">Open the store</a></p>
+          </article>
         </div>
       </div>
     </section>
@@ -514,23 +496,20 @@ python3 -m lemdesk_pro menubar
     <div class="wrap footer-grid">
       <div class="footer-brand">
         <a class="logo" href="/">LEM<span>dev</span></a>
-        <p>Local AI continuity for developers with more than one desk.</p>
-        <a href="mailto:hello@lemdev.com">hello@lemdev.com</a>
+        <p>A small software shop run by a person.</p>
+        <p>Desk support: <a href="mailto:desk@lemdev.com">desk@lemdev.com</a></p>
       </div>
       <div class="footer-links">
         <strong>Product</strong>
-        <a href="#features">Features</a>
-        <a href="#rooms">Rooms</a>
-        <a href="#start">Get started</a>
-        <a href="/pricing.html">LemDev Desk Pro</a>
-        <a href="/demo.html">Demo</a>
-        <a href="#we-code">We code</a>
-        <a href="https://store.lemdev.com/">The store</a>
-        <a href="https://github.com/lemdev-apps/LemDesk" rel="noopener noreferrer">GitHub</a>
+        <a href="#desk">LemDev Desk</a>
+        <a href="#pricing">Pricing</a>
+        <a href="https://github.com/lemdev-apps/LemDesk" rel="noopener noreferrer">Open-source core</a>
+        <a href="https://store.lemdev.com">LemDev store</a>
+        <a href="#custom-development">Custom development</a>
       </div>
       <div class="footer-links">
         <strong>Legal</strong>
-        <p class="footer-note">Not affiliated with Docker, Cursor, Anthropic, or OpenAI.</p>
+        <p class="footer-note">LemDev Desk is not affiliated with Docker or any AI vendor.</p>
       </div>
     </div>
     <div class="wrap footer-bottom">

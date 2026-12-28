@@ -25,7 +25,7 @@
         <a href="/">Home</a>
         <a href="/demo.html">Demo</a>
         <a href="/pricing.html" class="nav-active">Pricing</a>
-        <a class="nav-cta" href="#waitlist">Join launch list</a>
+        <a class="nav-cta" href="https://buy.stripe.com/9B6dR9fymaKO8cQ2sbb3q1j">Start Pro — free for 3 days</a>
       </nav>
     </div>
   </header>
@@ -71,8 +71,8 @@
               <li>One-click sync from menu bar</li>
               <li>Early access + priority support</li>
             </ul>
-            <a class="btn btn-primary btn-block" href="#waitlist">Join Pro launch list</a>
-            <p class="pricing-note">Free for 3 days, then $20.00/month · Extra code packs cost more · Checkout opens soon</p>
+            <a class="btn btn-primary btn-block" href="https://buy.stripe.com/9B6dR9fymaKO8cQ2sbb3q1j">Start Pro — free for 3 days, then $20.00/month</a>
+            <p class="pricing-note">Free for 3 days, then $20.00/month · Extra code packs cost more · Your license key arrives by email the same day, from a person · Cancel anytime by emailing desk@lemdev.com — a person handles it</p>
           </article>
 
           <article class="pricing-card">
@@ -85,7 +85,7 @@
               <li>Team health dashboard</li>
               <li>SSO + audit (roadmap)</li>
             </ul>
-            <a class="btn btn-ghost btn-block" href="mailto:hello@lemdev.com?subject=LemDev%20Desk%20Team">Contact us →</a>
+            <a class="btn btn-ghost btn-block" href="mailto:desk@lemdev.com?subject=LemDev%20Desk%20Team">Contact us →</a>
           </article>
         </div>
       </div>
@@ -140,28 +140,22 @@
           </article>
           <article class="gtm-card">
             <span class="gtm-num">3</span>
-            <h3>Launch list → Pro</h3>
-            <p>Pro is free for 3 days, then $20.00/month. Word of mouth from multi-room builders.</p>
+            <h3>Trial → Pro</h3>
+            <p>Pro is free for 3 days, then $20.00/month. Checkout is open — your license key arrives by email the same day, from a person.</p>
           </article>
         </div>
       </div>
     </section>
 
-    <section id="waitlist" class="section">
+    <section id="get-pro" class="section">
       <div class="wrap wrap-narrow">
-        <p class="eyebrow reveal">Launch list</p>
-        <h2 class="reveal">Get early access</h2>
-        <p class="reveal" style="color: var(--muted); margin-bottom: 1.5rem;">Join the launch list for early access and the demo build today. Checkout opens soon — one email, no spam.</p>
-        <form class="waitlist-form reveal" action="https://formsubmit.co/hello@lemdev.com" method="POST">
-          <input type="hidden" name="_subject" value="LemDev Desk Pro launch list">
-          <input type="hidden" name="_captcha" value="false">
-          <input type="hidden" name="_next" value="https://lemdev.com/pricing.html?joined=1">
-          <label class="sr-only" for="email">Email</label>
-          <input type="email" id="email" name="email" placeholder="you@company.com" required autocomplete="email">
-          <button type="submit" class="btn btn-primary">Join launch list</button>
-        </form>
-        <p id="waitlist-thanks" class="waitlist-thanks reveal" hidden>You're on the list. We'll reach out before launch.</p>
-        <p class="reveal demo-hint">Want to try it now? Clone the repo and run <code>python3 -m lemdesk_pro menubar</code> — the demo build ships in main — menu bar is Mac only.</p>
+        <p class="eyebrow reveal">Get Pro</p>
+        <h2 class="reveal">Start Pro today</h2>
+        <p class="reveal" style="color: var(--muted); margin-bottom: 1.5rem;">Pro is free for 3 days, then $20.00/month. Your license key arrives by email the same day, from a person. Cancel anytime by emailing <a href="mailto:desk@lemdev.com">desk@lemdev.com</a> — a person handles it.</p>
+        <p class="reveal">
+          <a class="btn btn-primary btn-lg" href="https://buy.stripe.com/9B6dR9fymaKO8cQ2sbb3q1j">Start Pro — free for 3 days, then $20.00/month</a>
+          <a class="btn btn-ghost btn-lg" href="https://github.com/lemdev-apps/LemDesk" rel="noopener noreferrer">Get Starter free</a>
+        </p>
       </div>
     </section>
   </main>
@@ -171,7 +165,7 @@
       <div class="footer-brand">
         <a class="logo" href="/">LEM<span>dev</span></a>
         <p>Independent tools for local AI workflows.</p>
-        <a href="mailto:hello@lemdev.com">hello@lemdev.com</a>
+        <a href="mailto:desk@lemdev.com">desk@lemdev.com</a>
       </div>
       <div class="footer-links">
         <strong>Product</strong>
@@ -192,10 +186,5 @@
   </footer>
 
   <script src="js/main.js"></script>
-  <script>
-    if (new URLSearchParams(location.search).get('joined') === '1') {
-      document.getElementById('waitlist-thanks').hidden = false;
-    }
-  </script>
 </body>
 </html>
