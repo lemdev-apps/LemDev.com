@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PAOS — The Claim System for Public Adjusters | LemDev</title>
+<meta name="description" content="Your CRM is a filing cabinet. PAOS reads the whole claim file — email, policy, photos, estimates — into facts cited to the page. $129/month, flat, no tiers. Free Claim Brain Evaluation on GitHub.">
+<meta name="author" content="LemDev">
+<meta name="theme-color" content="#08080c">
+<link rel="canonical" href="https://lemdev.com/paos">
+<meta property="og:title" content="PAOS — The Claim System for Public Adjusters | LemDev">
+<meta property="og:description" content="PAOS reads the whole claim file and returns facts cited to the page, with MISSING and CONFLICT flagged. $129/month, flat, no tiers.">
+<meta property="og:url" content="https://lemdev.com/paos">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="LemDev">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%230c0f14'/><text x='16' y='22' text-anchor='middle' font-family='system-ui' font-size='14' font-weight='700' fill='%233dd6c3'>L</text></svg>">
+<style>
+  :root{
+    --bg:#08080c; --panel:#12121b; --line:#262633; --ink:#f4f4f0; --muted:#a7a7b5;
+    --amber:#ffb340; --cyan:#38e1ff; --lime:#c6f135; --pink:#ff6ec7; --violet:#b18cff;
+    --radius:16px;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:"Barlow",system-ui,sans-serif;line-height:1.55}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 20px 64px}
+  header{padding:36px 0 4px;text-align:center}
+  .brand{font-family:"Barlow Condensed",sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-size:15px}
+  h1{font-family:"Barlow Condensed",sans-serif;font-size:clamp(40px,7.5vw,76px);line-height:.95;margin:10px 0 6px;text-transform:uppercase}
+  h1 .a{color:var(--amber)} h1 .b{color:var(--cyan)}
+  .tag{font-size:clamp(18px,3vw,24px);color:var(--ink);margin:6px 0 2px}
+  .sub{color:var(--muted);max-width:760px;margin:8px auto 0;font-size:clamp(17px,2.4vw,20px)}
+  h2{font-family:"Barlow Condensed",sans-serif;font-size:clamp(30px,5vw,44px);text-transform:uppercase;letter-spacing:.03em;margin:52px 0 6px}
+  .lede{color:var(--muted);max-width:780px;margin:0 0 20px;font-size:18px}
+  a{color:var(--cyan)}
+  .btn{display:inline-block;background:var(--amber);color:#0c0f14;font-weight:700;text-decoration:none;padding:12px 20px;border-radius:12px;margin-top:10px;font-size:17px}
+  .btn.alt{background:var(--cyan)}
+  .btn.ghost{background:transparent;color:var(--cyan);border:2px solid var(--cyan)}
+  .btn.big{display:block;text-align:center;font-size:clamp(21px,3.4vw,27px);padding:20px 24px;border-radius:16px;margin-top:0}
+  .videowrap{position:relative;width:100%;aspect-ratio:16/9;overflow:hidden;border-radius:16px;background:#0c0f14;border:1px solid var(--line)}
+  .videowrap iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+  .shotcard{background:var(--panel);border:1px solid var(--line);border-radius:20px;overflow:hidden;margin-top:26px}
+  .shotcard img.shot{width:100%;display:block;background:#0c0f14}
+  .shotcard .cap{padding:16px 22px 20px;color:var(--muted);font-size:16px}
+  .shotcard .cap b{color:var(--ink)}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:20px 22px}
+  .card h3{font-family:"Barlow Condensed",sans-serif;font-size:28px;margin:2px 0 6px;text-transform:uppercase}
+  .card p{color:var(--muted);margin:6px 0}
+  .card p b{color:var(--ink)}
+  .buybox{background:var(--panel);border:2px solid var(--amber);border-radius:20px;padding:28px 26px;margin-top:26px;text-align:center}
+  .buybox .price{font-family:"Barlow Condensed",sans-serif;font-size:clamp(40px,7vw,64px);line-height:1;margin:4px 0}
+  .buybox .fine{color:var(--muted);font-size:16px;margin-top:14px}
+  .shortrow{display:flex;flex-wrap:wrap;gap:20px;align-items:center;background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:20px 22px;margin-top:26px}
+  .shortrow .txt{flex:1 1 320px}
+  .shortrow h3{font-family:"Barlow Condensed",sans-serif;font-size:28px;margin:0 0 4px;text-transform:uppercase}
+  .shortrow p{color:var(--muted);margin:4px 0}
+  footer{margin-top:56px;padding-top:20px;border-top:1px solid var(--line);color:var(--muted);text-align:center;font-size:15px}
+  footer .refrain{color:var(--ink);font-size:17px}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <p class="brand">PAOS · by LemDev.com</p>
+  <h1>Your CRM is a <span class="a">filing cabinet.</span><br>PAOS <span class="b">reads the whole claim file.</span></h1>
+  <p class="tag">PAOS by LemDev.com — the claim system for public adjusters.</p>
+  <p class="sub">A CRM stores fields. A claim doesn't live in fields — it lives in the email thread, the policy PDF, the photos, the estimate, the letter that contradicts the other letter. PAOS reads all of it and hands you the facts, cited to the page. <strong>$129/month, flat, no tiers.</strong></p>
+</header>
+
+<h2>Watch the whole walk</h2>
+<p class="lede">One claim, start to finish, on the screens you would work in: the board → a new file → signing on one screen → the policy imported and reviewed → the estimate → the proof of loss → negotiations → the photos.</p>
+<div class="videowrap">
+  <iframe src="https://www.youtube.com/embed/rqGgnVTYQbQ" title="PAOS Walkthrough: One Claim, Start to Finish" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe>
+</div>
+<p class="lede" style="margin-top:12px">Watch the whole walk: one claim, start to finish (2:56).</p>
+
+<div class="shortrow">
+  <div class="txt">
+    <h3>Short on time?</h3>
+    <p>The 60-second version: PAOS reads a claim file and flags what is missing and what conflicts — in under a minute.</p>
+  </div>
+  <a class="btn alt" href="https://www.youtube.com/shorts/ETnahrCb9Lo">Watch the 60-second version →</a>
+</div>
+
+<h2>The board</h2>
+<p class="lede">The first screen is the work: every open claim, and what each one needs next. No charts. No welcome banner. The job, in front of you.</p>
+<div class="shotcard">
+  <img class="shot" src="assets/paos-dashboard.png" alt="PAOS board — every open claim and what it needs next">
+  <p class="cap"><b>The board: every open claim and what it needs next.</b> Sample claim, invented data.</p>
+</div>
+
+<h2>The policy, read back to you</h2>
+<p class="lede">Import the policy and PAOS reads the whole document. Every fact comes back with the page it came from. What the file doesn't say is flagged <b>MISSING</b>. What contradicts itself is flagged <b>CONFLICT</b>. Nothing is guessed, and nothing is invented.</p>
+<div class="shotcard">
+  <img class="shot" src="assets/paos-review.png" alt="PAOS policy review — facts cited to the page, MISSING and CONFLICT flagged">
+  <p class="cap"><b>Policy review: facts cited to the page, MISSING and CONFLICT flagged.</b> Sample claim, invented data.</p>
+</div>
+
+<h2>Start free: the Claim Brain Evaluation</h2>
+<p class="lede">Before you pay for anything, grade your own shop. The Claim Brain Evaluation is a free skill you run on a copy of one firm folder. It scores six things — and hands you a gap report in plain words.</p>
+<div class="grid">
+  <div class="card"><h3>Intake</h3><p>Is the first call captured whole, or re-typed three times?</p></div>
+  <div class="card"><h3>Email</h3><p>Does the thread become the record, or does it sit in an inbox?</p></div>
+  <div class="card"><h3>Policy</h3><p>Can you pull the one page that decides the claim, cited?</p></div>
+  <div class="card"><h3>CRM</h3><p>Are your fields a summary of the work, or a second job?</p></div>
+  <div class="card"><h3>Documents</h3><p>Can every number in a letter be traced to its source?</p></div>
+  <div class="card"><h3>Agents</h3><p>Who drafts, who checks, who is never allowed to send?</p></div>
+</div>
+<p style="margin-top:20px"><a class="btn ghost" href="https://github.com/lemdev-apps/claim-brain-evaluation">Get the free evaluation on GitHub →</a></p>
+
+<h2>See it live first</h2>
+<p class="lede">A working preview is up right now — a real claim file read into page-cited facts, and a carrier package built from them.</p>
+<p><a class="btn ghost" href="https://bubbleflow.claimstep.com">Open the live preview →</a></p>
+
+<h2>How PAOS works in your office</h2>
+<div class="grid">
+  <div class="card"><h3>Drafts, never sends</h3><p>PAOS prepares the packet. <b>The licensed human reviews it and sends it.</b> Always. Nothing leaves your office on its own.</p></div>
+  <div class="card"><h3>Local-first</h3><p>PAOS runs on <b>your own machines</b>, with local models. Client data never leaves your firm's network.</p></div>
+  <div class="card"><h3>One price</h3><p><b>$129/month.</b> Flat. No tiers, no per-seat games, no percent of anything. No higher level exists.</p></div>
+</div>
+
+<div class="buybox">
+  <p class="price">$129/month</p>
+  <p style="color:var(--muted);margin:0 0 18px">PAOS by LemDev.com — one workspace for claims and appraisals.</p>
+  <a class="btn big" href="https://buy.stripe.com/bJeaEX99Y5qu0KoeaTb3q07">Get PAOS — $129/month</a>
+  <p class="fine">Pay by card through Stripe. Onboarding starts the same day, by a person.</p>
+  <p class="fine">Run the free evaluation first if you like — the gap report is the honest way in. Questions: <a href="mailto:desk@lemdev.com">desk@lemdev.com</a></p>
+</div>
+
+<footer>
+  <p class="refrain">LemDev builds local-first tools for small offices.</p>
+  <p><a href="mailto:desk@lemdev.com">desk@lemdev.com</a> · <a href="https://lemdev.com/">lemdev.com</a> · <a href="https://store.lemdev.com/">store.lemdev.com</a></p>
+  <p>PAOS is software for licensed professionals. It drafts and organizes; it does not adjust claims, and it never sends anything on its own. Publisher: LemDev.</p>
+</footer>
+
+</div>
+</body>
+</html>
